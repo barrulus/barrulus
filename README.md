@@ -28,9 +28,19 @@ My work wanders through **Linux & Wayland**, **procedural generation**, **creati
 
 The recurring question: *“What if it did something a bit more fun?”*
 
-If ou're enjoying things I do, please support me on [Ko-Fi](https://ko-fi.com/barrulus)
+If you're enjoying things I do, please support me on [Ko-Fi](https://ko-fi.com/barrulus)
 
 <br clear="all">
+
+## About me
+
+Beyond the code, I've spent a good chunk of my working life in the space between people and technology. In the part of the room where someone has a problem, someone else has a tool, and neither quite speaks the other's language. I like being the one who translates.
+
+The roles I gravitate toward sit at the meeting point of sales, product and engineering. I enjoy working out what someone actually needs, getting under the skin of how a thing really behaves, and then explaining it back in a way that lands, whether the person across from me is a builder or a buyer.
+
+I don't really divide the world into "technical" and "non-technical" people. I think in terms of curiosity, good questions, and taking the time to understand a system well enough to explain it to anyone.
+
+The thread through everything I do is the same one you'll see in the projects below: follow the interesting thing, understand how it works, and bring a little creativity to solving the problem in front of me. Technology is at its best when it's in service of people, and people are at their best when someone takes the time to make the complicated feel simple.
 
 ##  What I'm playing with
 
