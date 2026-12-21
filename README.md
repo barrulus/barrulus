@@ -59,6 +59,22 @@ The thread through everything I do is the same one you'll see in the projects be
 |  **[clepho](https://github.com/barrulus/clepho)** | A Rust TUI for cleaning up photo stores. Even the photo pile deserves a little order. |
 |  **[log-vector](https://github.com/barrulus/log-vector)** | System logs indexed into a vector database for natural-language exploration. Ask the logs what happened. |
 
+## Open-source side quests in numbers
+
+A little bit of code, a lot of curiosity, and a whole ecosystem of people making interesting things together.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/impact-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/impact-light.svg">
+    <img src="./assets/impact-light.svg" alt="GitHub contributions, merged external pull requests, personal repository adoption, and community project statistics" width="920">
+  </picture>
+</p>
+
+[Explore my repositories](https://github.com/barrulus?tab=repositories) · [Browse my merged upstream PRs](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Abarrulus+-user%3Abarrulus&type=pullrequests)
+
+<sub>Updated daily from GitHub. My repository totals include forks and archived projects. Community stars describe each project as a whole, not my personal impact or user counts.</sub>
+
 ---
 
 <p align="center">

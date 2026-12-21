@@ -1,0 +1,32 @@
+name: Refresh profile impact dashboard
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-impact
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    if: github.ref_name == github.event.repository.default_branch
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate public GitHub metrics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/generate_impact.py
+      - name: Commit generated SVGs
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/impact-dark.svg assets/impact-light.svg
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: refresh open-source impact dashboard'
+            git push
+          fi
